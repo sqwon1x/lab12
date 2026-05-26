@@ -1,0 +1,17 @@
+﻿<Window x:Class="lab12.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:lab12"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="500">
+    <Grid>
+        <Canvas Name="MyCanvas" Width="350" Height="350" Background="LightGray" HorizontalAlignment="Left" VerticalAlignment="Top" Margin="20,20,0,0"/>
+
+        <StackPanel HorizontalAlignment="Right" VerticalAlignment="Top" Margin="0,20,20,0" Width="100">
+            <Button Name="BtnDraw" Content="Намалювати" Click="BtnDraw_Click" Margin="0,0,0,10" Height="30"/>
+            <Button Name="BtnSave" Content="Зберегти PNG" Click="BtnSave_Click" Height="30"/>
+        </StackPanel>
+    </Grid>
+</Window>
